@@ -10,5 +10,17 @@ Further reading:
 * https://cafetele.com/system-information-block-lte/
 * https://www.sharetechnote.com/html/Handbook_LTE_SIB.html
 
+# SINR
+Signal to Interference plus Noise Ratio = (S / (N + I))
+
+# RSRP
+Reference Signal Received Power (RSRP)
+
+# RSSI
+Received Signal Strength Indicator (RSSI)
+
+# RSRQ
+Reference Signal Received Quality
+
 # UE
 User Equipment (UE) refers to a mobile device, such as a smartphone, tablet, laptop, or other wireless device that's used to access the network (https://inseego.com/resources/5g-glossary/what-is-ue/)
