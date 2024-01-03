@@ -3,6 +3,12 @@ Automatic Neighbor Relation (ANR) is a procedure for a cell to detect neighborin
 
 Further reading: https://www.sharetechnote.com/html/Handbook_LTE_ANR.html
 
+# Paging
+Paging is the mechanism for a network to send data to a [[UE | glossary#ue]].
+
+Further reading:
+* https://www.sharetechnote.com/html/Paging_LTE.html
+
 # RACH
 Random Access Channel is the first message from [[UE | glossary#ue]] to [[eNB | glossary#enodeb]] when you power it on. 
 
