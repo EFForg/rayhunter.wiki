@@ -1,6 +1,6 @@
 # ANR
 
-Automatic Neighbor Relation (ANR) is a procedure for a cell to detect neighboring cells. A cell performs ANR by instructing [[UEs | glossary#UE]] to detect and measure the cells around them and report back their results.
+Automatic Neighbor Relation (ANR) is a procedure for a cell to detect neighboring cells. A cell performs ANR by instructing [[UEs | glossary#ue]] to detect and measure the cells around them and report back their results.
 
 Further reading: https://www.sharetechnote.com/html/Handbook_LTE_ANR.html
 
