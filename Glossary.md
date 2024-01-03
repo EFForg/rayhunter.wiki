@@ -3,6 +3,9 @@ Automatic Neighbor Relation (ANR) is a procedure for a cell to detect neighborin
 
 Further reading: https://www.sharetechnote.com/html/Handbook_LTE_ANR.html
 
+# CGI
+Cell Global Identity
+
 # SIB
 System Information Blocks (SIB) are data sent by cells containing tons of different of information relevant to the [[UE | glossary#ue]]. There's 13 types of SIBs in [[LTE | glossary#lte]], each with different purposes and payloads.
 
