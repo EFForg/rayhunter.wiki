@@ -3,12 +3,22 @@ Automatic Neighbor Relation (ANR) is a procedure for a cell to detect neighborin
 
 Further reading: https://www.sharetechnote.com/html/Handbook_LTE_ANR.html
 
+# RACH
+Random Access Channel is the first message from [[UE | glossary#ue]] to [[eNB | glossary#enodeb]] when you power it on. 
+
+Further reading:
+* https://www.sharetechnote.com/html/RACH_LTE.html
+
 # RAN
 > The cellular radio access network (RAN) refers to the wireless portion of the network that connects the mobile phones to the core network through cells.
 from [1]
 
+# eNodeB
+
+Base stations are called eNodeB in LTE.
+
 # RRC
-Radio Resource Control manages the connection between a phone and a base station ([[eNodeB | glossary#eNodeB]]) [1]
+Radio Resource Control manages the connection between a phone and a base station ([[eNodeB | glossary#enodeb]]) [1]
 
 # NAS
 Non-Access Stratum manages the connection between a phone and the core network's [[MME | glossary#mme]]. [1]
