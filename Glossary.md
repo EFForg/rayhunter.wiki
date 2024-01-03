@@ -3,6 +3,18 @@ Automatic Neighbor Relation (ANR) is a procedure for a cell to detect neighborin
 
 Further reading: https://www.sharetechnote.com/html/Handbook_LTE_ANR.html
 
+# GSM
+The oldest cell network still widely used, AKA 2G. Only supports calling/texting, but in 2.5G data was introduced.
+
+# 3G
+Improved on [[GSM | glossary#gsm]] by having faster data rates and some improved security. AKA UMTS or CDMA2000.
+
+# LTE
+Long-Term Evolution standard. Offers significant improvements to [[3G | glossary#gsm]] in security and performance. AKA 4G or WiMax.
+
+# 5G
+Next-generation standard, aka 5G New Radio.
+
 # TAC
 In [[GSM | glossary#gsm]], Location Area Codes are IDs given to individual Location Areas.
 
