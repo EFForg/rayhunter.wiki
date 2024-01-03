@@ -22,13 +22,13 @@ In [[GSM | glossary#gsm]], Location Area Codes are IDs given to individual Locat
 In 4G, Tracking Area Codes are IDs given to individual Tracking Areas.
 
 # EARFCN
-E-UTRA Absolute Radio Frequency Channel Number is a carrier frequency identifier ranging from 0-65535. Each EARFCN uniquely identifies an LTE band and carrier frequency.
+E-UTRA Absolute Radio Frequency Channel Number is a carrier frequency identifier ranging from 0-65535. Each EARFCN uniquely identifies an [LTE](glossary#lte) band and carrier frequency.
 
 Further reading:
 * https://www.cablefree.net/wirelesstechnology/4glte/lte-carrier-frequency-earfcn/
 
 # PCI
-Physical Cell ID is an identifier for LTE cells. The ID is designed to allow [[UEs | glossary#ue]] differentiate between neighboring cells, minimize interference between them, and are assigned by network operators in a way to prevent collisions.
+Physical Cell ID is an identifier for [LTE](glossary#lte) cells. The ID is designed to allow [[UEs | glossary#ue]] differentiate between neighboring cells, minimize interference between them, and are assigned by network operators in a way to prevent collisions.
 
 In LTE, the PCI is a 9 bit value from 0-503, and in 5G it's a 24 bit value from 0 to 1007.
 
@@ -54,7 +54,7 @@ from [1]
 
 # eNodeB
 
-Base stations are called eNodeB in LTE.
+Base stations are called eNodeB in [LTE](glossary#lte).
 
 # RRC
 Radio Resource Control manages the connection between a phone and a base station ([[eNodeB | glossary#enodeb]]) [1]
