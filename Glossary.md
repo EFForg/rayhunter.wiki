@@ -3,6 +3,10 @@ Automatic Neighbor Relation (ANR) is a procedure for a cell to detect neighborin
 
 Further reading: https://www.sharetechnote.com/html/Handbook_LTE_ANR.html
 
+# RAN
+> The cellular radio access network (RAN) refers to the wireless portion of the network that connects the mobile phones to the core network through cells.
+from [1]
+
 # IMSI
 International Mobile Subscriber Identity, connected w/ a user's SIM card
 
@@ -35,4 +39,7 @@ Received Signal Strength Indicator (RSSI)
 Reference Signal Received Quality
 
 # UE
-User Equipment (UE) refers to a mobile device, such as a smartphone, tablet, laptop, or other wireless device that's used to access the network (https://inseego.com/resources/5g-glossary/what-is-ue/)
+User Equipment (UE) refers to a mobile device, such as a smartphone, tablet, laptop, or other wireless device that's used to access the network (https://inseego.com/resources/5g-glossary/what-is-ue/). Uniquely identified with an [[IMSI | Glossary#imsi]] and [[IMEI | Glossary#imei]].
+
+# Sources
+[1] https://api-depositonce.tu-berlin.de/server/api/core/bitstreams/99520397-8b47-4ea4-acd6-2b17c9a78bd4/content
