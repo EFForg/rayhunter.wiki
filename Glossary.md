@@ -3,6 +3,12 @@ Automatic Neighbor Relation (ANR) is a procedure for a cell to detect neighborin
 
 Further reading: https://www.sharetechnote.com/html/Handbook_LTE_ANR.html
 
+# EARFCN
+E-UTRA Absolute Radio Frequency Channel Number is a carrier frequency identifier ranging from 0-65535. Each EARFCN uniquely identifies an LTE band and carrier frequency.
+
+Further reading:
+* https://www.cablefree.net/wirelesstechnology/4glte/lte-carrier-frequency-earfcn/
+
 # PCI
 Physical Cell ID is an identifier for LTE cells. The ID is designed to allow [[UEs | glossary#ue]] differentiate between neighboring cells, minimize interference between them, and are assigned by network operators in a way to prevent collisions.
 
