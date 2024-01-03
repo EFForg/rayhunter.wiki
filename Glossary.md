@@ -7,10 +7,10 @@ Further reading: https://www.sharetechnote.com/html/Handbook_LTE_ANR.html
 The oldest cell network still widely used, AKA 2G. Only supports calling/texting, but in 2.5G data was introduced.
 
 # 3G
-Improved on [[GSM | glossary#gsm]] by having faster data rates and some improved security. AKA UMTS or CDMA2000.
+Improved on [[GSM | glossary#gsmm]] by having faster data rates and some improved security. AKA UMTS or CDMA2000.
 
 # LTE
-Long-Term Evolution standard. Offers significant improvements to [[3G | glossary#gsm]] in security and performance. AKA 4G or WiMax.
+Long-Term Evolution standard. Offers significant improvements to [[3G | glossary#3g]] in security and performance. AKA 4G or WiMax.
 
 # 5G
 Next-generation standard, aka 5G New Radio.
