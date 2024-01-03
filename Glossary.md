@@ -3,6 +3,14 @@ Automatic Neighbor Relation (ANR) is a procedure for a cell to detect neighborin
 
 Further reading: https://www.sharetechnote.com/html/Handbook_LTE_ANR.html
 
+# PCI
+Physical Cell ID is an identifier for LTE cells. The ID is designed to allow [[UEs | glossary#ue]] differentiate between neighboring cells, minimize interference between them, and are assigned by network operators in a way to prevent collisions.
+
+In LTE, the PCI is a 9 bit value from 0-503, and in 5G it's a 24 bit value from 0 to 1007.
+
+Further reading:
+* https://telcomaglobal.com/p/what-is-pci-in-lte-and-5g
+
 # Paging
 Paging is the mechanism for a network to send data to a [[UE | glossary#ue]].
 
