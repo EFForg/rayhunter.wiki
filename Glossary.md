@@ -7,6 +7,15 @@ Further reading: https://www.sharetechnote.com/html/Handbook_LTE_ANR.html
 > The cellular radio access network (RAN) refers to the wireless portion of the network that connects the mobile phones to the core network through cells.
 from [1]
 
+# RRC
+Radio Resource Control manages the connection between a phone and a base station ([[eNodeB | glossary#eNodeB]]) [1]
+
+# NAS
+Non-Access Stratum manages the connection between a phone and the core network's [[MME | glossary#mme]]. [1]
+
+# MME
+Mobile Management Entity manages mobility management and user authentication in 4G LTE [1].
+
 # IMSI
 International Mobile Subscriber Identity, connected w/ a user's SIM card
 
