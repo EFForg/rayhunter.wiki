@@ -94,13 +94,13 @@ Further reading:
 Signal to Interference plus Noise Ratio = (S / (N + I))
 
 # RSRP
-Reference Signal Received Power (RSRP)
+Reference Signal Received Power (RSRP). See https://www.cablefree.net/wirelesstechnology/4glte/rsrp-rsrq-measurement-lte/
 
 # RSSI
-Received Signal Strength Indicator (RSSI)
+Received Signal Strength Indicator (RSSI). See https://www.cablefree.net/wirelesstechnology/4glte/rsrp-rsrq-measurement-lte/
 
 # RSRQ
-Reference Signal Received Quality
+Reference Signal Received Quality. See https://www.cablefree.net/wirelesstechnology/4glte/rsrp-rsrq-measurement-lte/
 
 # UE
 User Equipment (UE) refers to a mobile device, such as a smartphone, tablet, laptop, or other wireless device that's used to access the network (https://inseego.com/resources/5g-glossary/what-is-ue/). Uniquely identified with an [[IMSI | Glossary#imsi]] and [[IMEI | Glossary#imei]].
