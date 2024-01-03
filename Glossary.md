@@ -3,6 +3,12 @@ Automatic Neighbor Relation (ANR) is a procedure for a cell to detect neighborin
 
 Further reading: https://www.sharetechnote.com/html/Handbook_LTE_ANR.html
 
+# TAC
+In [[GSM | glossary#gsm]], Location Area Codes are IDs given to individual Location Areas.
+
+# TAC
+In 4G, Tracking Area Codes are IDs given to individual Tracking Areas.
+
 # EARFCN
 E-UTRA Absolute Radio Frequency Channel Number is a carrier frequency identifier ranging from 0-65535. Each EARFCN uniquely identifies an LTE band and carrier frequency.
 
