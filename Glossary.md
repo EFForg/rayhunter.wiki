@@ -9,6 +9,21 @@ The oldest cell network still widely used, AKA 2G. Only supports calling/texting
 # 3G
 Improved on [[GSM | glossary#gsmm]] by having faster data rates and some improved security. AKA UMTS or CDMA2000.
 
+# BCCH
+Broadcast Control Channel
+
+# DCCH
+Dedicated Control Channel
+
+# SCH
+Shared Channel
+
+# MBMS
+Multimedia Broadcast Multicast Service
+
+# PCCH
+Paging Control Channel
+
 # LTE
 Long-Term Evolution standard. Offers significant improvements to [[3G | glossary#3g]] in security and performance. AKA 4G or WiMax.
 
