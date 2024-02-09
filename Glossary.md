@@ -30,7 +30,7 @@ Long-Term Evolution standard. Offers significant improvements to [[3G | glossary
 # 5G
 Next-generation standard, aka 5G New Radio.
 
-# TAC
+# LAC
 In [[GSM | glossary#gsm]], Location Area Codes are IDs given to individual Location Areas.
 
 # TAC
