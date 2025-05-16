@@ -9,6 +9,6 @@ sed -i "" -E 's/<old version>/<new version>/g' */Cargo.toml
 3. Download the release.tar file 
 4. Move the tarball to a subdirectory rayhunter-<version>
 5. Untar the file `tar -xv -C rayhunter-<Version> -f release.tar`
-6. Zip the release directory
+6. Zip the release directory `zip -r rayhunter-<version>.zip rayhunter-<version>`
 7. Take a sha256 sum `sha256sum rayhunter-<version>.zip > rayhunter-version.zip.sha256`
 8. Make a release, Upload the sha256 sum and release zip file 
