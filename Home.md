@@ -1,1 +1,1 @@
-Wiki landing page
+**This wiki is largely outdated and mostly kept for historic purposes. The docs are at https://efforg.github.io/rayhunter/**
