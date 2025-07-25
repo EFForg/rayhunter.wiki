@@ -3,7 +3,7 @@
 git checkout main
 git pull
 git checkout -b version bump
-sed -i "" -E 's/<old version>/<new version>/g' */Cargo.toml
+sed -i -E 's/<old version>/<new version>/g' */Cargo.toml
 ```
 2. Go to the actions page and view the latest action https://github.com/EFForg/rayhunter/actions
 3. Download the rayhunter-v<version> file 
